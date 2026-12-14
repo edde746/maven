@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../compose-focus/0.1.1/compose-focus-0.1.1.module",
+    "group": "dev.edde746",
+    "module": "compose-focus",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-focus-jvm-0.1.1.jar",
+          "url": "compose-focus-jvm-0.1.1.jar",
+          "size": 204291,
+          "sha512": "e82d14b97d275b87f32b758cdf112fe2eb8dfda741c7f8df16faa8bd6802cbf7dfd25e3e81c3964140e740b13cbebccd1fab7cbd3bcac29af5d289025fe1001b",
+          "sha256": "1fb7788295026c680abb2f55c53d5766d72cdbe0062eceff0af357196c8c8829",
+          "sha1": "04f7fa73a2777aa6aab0c951ae475f727865aba3",
+          "md5": "f3faccccbb8f786e3db256bdd2f1944f"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-focus-jvm-0.1.1.jar",
+          "url": "compose-focus-jvm-0.1.1.jar",
+          "size": 204291,
+          "sha512": "e82d14b97d275b87f32b758cdf112fe2eb8dfda741c7f8df16faa8bd6802cbf7dfd25e3e81c3964140e740b13cbebccd1fab7cbd3bcac29af5d289025fe1001b",
+          "sha256": "1fb7788295026c680abb2f55c53d5766d72cdbe0062eceff0af357196c8c8829",
+          "sha1": "04f7fa73a2777aa6aab0c951ae475f727865aba3",
+          "md5": "f3faccccbb8f786e3db256bdd2f1944f"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "compose-focus-jvm-0.1.1-sources.jar",
+          "url": "compose-focus-jvm-0.1.1-sources.jar",
+          "size": 47657,
+          "sha512": "5591f19ec55ac3b0e2a21629cb0043c8bc0af30a0eed69c266ba82423825facab10a0386ff1e34a49428567a5ea166341a7d7f2f215b7ba22412af5044c13b89",
+          "sha256": "97b0138d5e0947d83ad19ebd73f990cbcaa0e1f55d6c02d3faca89e7d9d52c90",
+          "sha1": "b1fce669498e8bfb36ea62fdf9d9eb222e823b81",
+          "md5": "864961975db54cfe098119fa847ffb15"
+        }
+      ]
+    }
+  ]
+}
