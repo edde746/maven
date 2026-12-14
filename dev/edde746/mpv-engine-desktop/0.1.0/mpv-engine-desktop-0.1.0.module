@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.edde746",
+    "module": "mpv-engine-desktop",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.edde746",
+          "module": "mpv-engine-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "strictly": "1.12.1",
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-desktop-0.1.0.jar",
+          "url": "mpv-engine-desktop-0.1.0.jar",
+          "size": 482857,
+          "sha512": "929c629f1a73fdfb5fa69789ae06477ee0f90fee1b134cbb48fd7cbb047805dca46f43fa83c733b70b44956128cda96c711432e3faed9d98b55ebaa10d426e7b",
+          "sha256": "2ff655ba8c85d21953bf6da59d4ae3989de493cc045cb1321b7f8ea186196e36",
+          "sha1": "cbf5a7a96787d51ac5ce4e5f142abfbfafdfcaa4",
+          "md5": "ae11c46c51d1e564785f96732ab87696"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-swing",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "dev.edde746",
+          "module": "mpv-engine-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "strictly": "1.12.1",
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-desktop-0.1.0.jar",
+          "url": "mpv-engine-desktop-0.1.0.jar",
+          "size": 482857,
+          "sha512": "929c629f1a73fdfb5fa69789ae06477ee0f90fee1b134cbb48fd7cbb047805dca46f43fa83c733b70b44956128cda96c711432e3faed9d98b55ebaa10d426e7b",
+          "sha256": "2ff655ba8c85d21953bf6da59d4ae3989de493cc045cb1321b7f8ea186196e36",
+          "sha1": "cbf5a7a96787d51ac5ce4e5f142abfbfafdfcaa4",
+          "md5": "ae11c46c51d1e564785f96732ab87696"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mpv-engine-desktop-0.1.0-sources.jar",
+          "url": "mpv-engine-desktop-0.1.0-sources.jar",
+          "size": 147830,
+          "sha512": "794fc8d210b3e3b9d302e367b70d414b8573497d4a5379a09fa19021085b6ab44d66d3e366922b1daf61042e96ca65f74beb7a2fb2cbd19fd399b4b0cd981fbb",
+          "sha256": "d30eee8775be588abcad3002c18922a8cc0ff3e511852bd1b494db95f7feeb51",
+          "sha1": "fa75e64570eeedcff3a9fd9969cec16490f73f27",
+          "md5": "a0f46a2d7298cfd97d0f8494a4af5ca5"
+        }
+      ]
+    }
+  ]
+}

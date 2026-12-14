@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mpv-engine-core/0.1.0/mpv-engine-core-0.1.0.module",
+    "group": "dev.edde746",
+    "module": "mpv-engine-core",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core.aar",
+          "url": "mpv-engine-core-android-0.1.0.aar",
+          "size": 511813,
+          "sha512": "93b701a21693b068ba87cb48cedf5a2094a0bd31b993947e218af78182592c797c37b1184167ce4390eed5e7f5be1da12ac8c98ee932988cc613490fc49ea82a",
+          "sha256": "8e8bf4a0d1c1b4ed301744acd72e3ffa8a31928fc09599b012760112fa5db395",
+          "sha1": "ca33e7037040aae01f1a86affbcabb7d4f2369fc",
+          "md5": "5eb02e30f694400d93654eb73b34e0ca"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core.aar",
+          "url": "mpv-engine-core-android-0.1.0.aar",
+          "size": 511813,
+          "sha512": "93b701a21693b068ba87cb48cedf5a2094a0bd31b993947e218af78182592c797c37b1184167ce4390eed5e7f5be1da12ac8c98ee932988cc613490fc49ea82a",
+          "sha256": "8e8bf4a0d1c1b4ed301744acd72e3ffa8a31928fc09599b012760112fa5db395",
+          "sha1": "ca33e7037040aae01f1a86affbcabb7d4f2369fc",
+          "md5": "5eb02e30f694400d93654eb73b34e0ca"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "mpv-engine-core-android-0.1.0-sources.jar",
+          "url": "mpv-engine-core-android-0.1.0-sources.jar",
+          "size": 221706,
+          "sha512": "0a0caa16dc4b92cfaff42451bda62d012ec5647406510d6d256ac20d79a3f94a4fae05071f5d0485c4f42ed6cc4683d22f60f56ab07f1a2f8e724e65920272ab",
+          "sha256": "08841fe9cdeb26c372a1ccc87b771dd88d55411143f3af285e43087d8b2d80af",
+          "sha1": "e665dd8d1ee54a240e932463d1bc7e3459b74653",
+          "md5": "1ef277636bb97214ae06ce9f46acb5dc"
+        }
+      ]
+    }
+  ]
+}
