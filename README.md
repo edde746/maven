@@ -8,8 +8,11 @@ at **https://edde746.github.io/maven/**.
 | [kmp-kit](https://github.com/edde746/kmp-kit) | `desktop-platform`, `trackers`, `compose-focus`, the `dev.edde746.strings` plugin |
 | [mpv-build](https://github.com/edde746/mpv-build) | `mpv-engine-core`, `mpv-engine-desktop`, `mpv-engine-android`, `mpv-android`, the `dev.edde746.mpv-artifacts` plugin |
 
-Each source's release workflow publishes a tagged version here and commits it as `dev.edde746 <source> <version>`;
-nothing is published by hand. Every file is signed (`.asc`) by the key `35D926AB946847B2`.
+Each source's release workflow publishes a tagged version here as one commit (`dev.edde746 kmp-kit <version>`,
+`dev.edde746 mpv-build kotlin <version>`, `dev.edde746 mpv-build gradle-plugin <version>`) and never replaces a
+published file; nothing is published by hand. Every file is signed (`.asc`) by the key `35D926AB946847B2`. Releases
+publish no javadoc jars (only Maven Central asks for them); the first versions here, copied from Maven Central, have
+them.
 
 ## Using it
 
