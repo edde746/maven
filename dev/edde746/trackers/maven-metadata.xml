@@ -3,12 +3,13 @@
   <groupId>dev.edde746</groupId>
   <artifactId>trackers</artifactId>
   <versioning>
-    <latest>0.2.0</latest>
-    <release>0.2.0</release>
+    <latest>0.2.1</latest>
+    <release>0.2.1</release>
     <versions>
       <version>0.1.1</version>
       <version>0.2.0</version>
+      <version>0.2.1</version>
     </versions>
-    <lastUpdated>20261215012404</lastUpdated>
+    <lastUpdated>20261215121254</lastUpdated>
   </versioning>
 </metadata>

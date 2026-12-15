@@ -1,0 +1,190 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.edde746",
+    "module": "compose-focus",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-focus-metadata-0.2.1.jar",
+          "url": "compose-focus-0.2.1.jar",
+          "size": 14041,
+          "sha512": "d11c748e8c1abbcc115382eaccac04c3a31d9fff159005b900a44b452e8695f09dbc5208b1ac997eb58f228ef7b382727f0ff18b207be6a62a2a6c34a92fcc7a",
+          "sha256": "9bc395fc6faaecd8886b520fc677682b3af842b88233c65bc640dd00550eb6dc",
+          "sha1": "785b18881ef90987bf8999be4921010c0ccd00be",
+          "md5": "ddea7f8cc6424fb423b21e84942a93a7"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "compose-focus-kotlin-0.2.1-sources.jar",
+          "url": "compose-focus-0.2.1-sources.jar",
+          "size": 46456,
+          "sha512": "721fb8c1cf3234c7b5434eff9bf340b5d4e2dea7199f8914cdcee3fb61d72b6ded872efaaaa3e8b7908df750b5638ee5e9efe4ff18af5d9473eec7aaceafde5d",
+          "sha256": "371e97a32bff0ba81c79fd89e7756c3aa61afa53b7f6bef34e9448bf7e1cc988",
+          "sha1": "2384885fe360091ae5b5247ec4715cb987eed969",
+          "md5": "6c6a6df34587a43eef0b6c9b5a292072"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../compose-focus-android/0.2.1/compose-focus-android-0.2.1.module",
+        "group": "dev.edde746",
+        "module": "compose-focus-android",
+        "version": "0.2.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../compose-focus-android/0.2.1/compose-focus-android-0.2.1.module",
+        "group": "dev.edde746",
+        "module": "compose-focus-android",
+        "version": "0.2.1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../compose-focus-android/0.2.1/compose-focus-android-0.2.1.module",
+        "group": "dev.edde746",
+        "module": "compose-focus-android",
+        "version": "0.2.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../compose-focus-jvm/0.2.1/compose-focus-jvm-0.2.1.module",
+        "group": "dev.edde746",
+        "module": "compose-focus-jvm",
+        "version": "0.2.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../compose-focus-jvm/0.2.1/compose-focus-jvm-0.2.1.module",
+        "group": "dev.edde746",
+        "module": "compose-focus-jvm",
+        "version": "0.2.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../compose-focus-jvm/0.2.1/compose-focus-jvm-0.2.1.module",
+        "group": "dev.edde746",
+        "module": "compose-focus-jvm",
+        "version": "0.2.1"
+      }
+    }
+  ]
+}

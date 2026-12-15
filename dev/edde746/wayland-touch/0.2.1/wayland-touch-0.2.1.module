@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.edde746",
+    "module": "wayland-touch",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.edde746",
+          "module": "desktop-platform",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wayland-touch-0.2.1.jar",
+          "url": "wayland-touch-0.2.1.jar",
+          "size": 92640,
+          "sha512": "f993691e5b8227f3eb899fbbd2bfc1132bfb3b13b55ece95a8cb56fc7b7b109cef5e85feb327617c052efb09379cd891fc40fd75da20ee8836e7a2482ce3b4f9",
+          "sha256": "7c9e1e5a8c66da31bfa67922f0f19849bac5f74966e8f65da38800183883bcb8",
+          "sha1": "8fdd34a2c145abee90eaa586b305a7659f3c3c33",
+          "md5": "21bf069089d1ab7cef752e46e8b1cc47"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.edde746",
+          "module": "desktop-platform",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wayland-touch-0.2.1.jar",
+          "url": "wayland-touch-0.2.1.jar",
+          "size": 92640,
+          "sha512": "f993691e5b8227f3eb899fbbd2bfc1132bfb3b13b55ece95a8cb56fc7b7b109cef5e85feb327617c052efb09379cd891fc40fd75da20ee8836e7a2482ce3b4f9",
+          "sha256": "7c9e1e5a8c66da31bfa67922f0f19849bac5f74966e8f65da38800183883bcb8",
+          "sha1": "8fdd34a2c145abee90eaa586b305a7659f3c3c33",
+          "md5": "21bf069089d1ab7cef752e46e8b1cc47"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "wayland-touch-0.2.1-sources.jar",
+          "url": "wayland-touch-0.2.1-sources.jar",
+          "size": 29805,
+          "sha512": "ab6264e2b7a9c9f6962250dc1484215b5fa7967af7b9e49e9ba34430e1c26d402801458a6495339baf2308d03ffc1cc80a24d56380030f05ac305e097bde0ddb",
+          "sha256": "cf0335ba96f3867cf7ec405969d88bfe3228e57758c9bcc0d73e9ffa7194e51b",
+          "sha1": "96fc54b54a134ed554238df18b5b64882d80c347",
+          "md5": "83a35943189ec0a1147dc7e61222fd0f"
+        }
+      ]
+    }
+  ]
+}
