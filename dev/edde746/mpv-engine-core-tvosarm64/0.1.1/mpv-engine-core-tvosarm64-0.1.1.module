@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mpv-engine-core/0.1.1/mpv-engine-core-0.1.1.module",
+    "group": "dev.edde746",
+    "module": "mpv-engine-core",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core-tvosArm64Main-0.1.1.klib",
+          "url": "mpv-engine-core-tvosarm64-0.1.1.klib",
+          "size": 539231,
+          "sha512": "c078cc033c3ab0e88d3c125e49b36b810de0b867e3bce1744a0ac01029ac2bfc88c2f72296a67c1f9c4e03c6676a5b6015206bb645410fa58f66ef6f59078b1c",
+          "sha256": "30af71068b0485b24059301cda0543d3c31123db8fd91fd1fc9478173834f09c",
+          "sha1": "46055b107ded203d23e384d6c07a2357d946c75e",
+          "md5": "76364da653a1bac59b3ac6234ca75bd0"
+        }
+      ]
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "mpv-engine-core-tvosarm64-0.1.1-sources.jar",
+          "url": "mpv-engine-core-tvosarm64-0.1.1-sources.jar",
+          "size": 221786,
+          "sha512": "12853ae92d607170805eeae1e7d8c8ebcceb3a1dffdf83e72480d49bbfaa1beab648874ef79aab97274c92cea6845f8f27d4151ed71dcdde3ffea3b1dfa27d4f",
+          "sha256": "807db00006506aebc27e0fb07c3331bbd1ca2cd7874e1994d461569ff6ca1c3f",
+          "sha1": "66c9389697afb72211551ad4b01c2556d557044f",
+          "md5": "7f6c81486d9b5b18051ba7e091d6c6eb"
+        }
+      ]
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core-tvosarm64-0.1.1-metadata.jar",
+          "url": "mpv-engine-core-tvosarm64-0.1.1-metadata.jar",
+          "size": 16461,
+          "sha512": "7f443812e75aeff5771523d292806b70ca2c76c6ccb41d247a603f897e228f878de8fb4d81bdc30f91833f08c0f62bdf2b5d85b51ca5a99b311a58ba6e6b7324",
+          "sha256": "a9bb476fc87fef739aae7a72e704dadafc71dfe1ef5a149a8b7070ba03353990",
+          "sha1": "88e8678ecb37106028fded4c6aa31669437bc9f3",
+          "md5": "3f3a64ebbdd5e81df99db1feedccf2b6"
+        }
+      ]
+    }
+  ]
+}
