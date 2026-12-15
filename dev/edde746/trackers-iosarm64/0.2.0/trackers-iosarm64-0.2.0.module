@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../trackers/0.2.0/trackers-0.2.0.module",
+    "group": "dev.edde746",
+    "module": "trackers",
+    "version": "0.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "trackers-iosArm64Main-0.2.0.klib",
+          "url": "trackers-iosarm64-0.2.0.klib",
+          "size": 400736,
+          "sha512": "94d955e48457865a289343cb35a25c0eb4555e63c5104dc4e8961c4b0c27a21082ee5c69c5e7613dc414490ee674ad254098e8bd637e514903b5013038b7eafa",
+          "sha256": "b689a371d84ce25425ee1aaff02245bccbbe65c3215fe880ac761346f9d2ea16",
+          "sha1": "0552601a37964c1fcddf3f027d4c2743cf8c4ab0",
+          "md5": "169f7105145e8706cbcd5398d714733f"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "trackers-iosarm64-0.2.0-sources.jar",
+          "url": "trackers-iosarm64-0.2.0-sources.jar",
+          "size": 110572,
+          "sha512": "78f8bcb384275e8ac018c3a282e023ebd56ae7df0bc9fdf27eb98375e98d100d9fdbf035632ba47c5002d359d1271e831886c89808e8916a03e747d90b64ff7b",
+          "sha256": "86c5bb9e90568ad3e3ef964b94c43c0548fd27140a7886fed2f1e48faca70577",
+          "sha1": "fbb75ab9df48bda3305c174a72ecf9e09fe64867",
+          "md5": "c559a4870a038c39116f2f2aac298073"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "trackers-iosarm64-0.2.0-metadata.jar",
+          "url": "trackers-iosarm64-0.2.0-metadata.jar",
+          "size": 13557,
+          "sha512": "3a1cc806e5d930d43069f6a9a67ec82173092822ab80b17b8c911996628ff0421b25c13f0a5018eb77a4d1a988d066a6e1d5ef58108e49d1485b4406891e82cc",
+          "sha256": "cbdeb3f335197ca1152c6c9bc3f70d6e654d8b4f5494ad2206993e8def5a25b1",
+          "sha1": "c8dcbd88c9a0bf38c88f11acd8505b0d61c852fb",
+          "md5": "ab5ae1bc93167073f3551a8118c8424d"
+        }
+      ]
+    }
+  ]
+}
