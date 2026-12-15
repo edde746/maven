@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mpv-engine-core/0.1.2/mpv-engine-core-0.1.2.module",
+    "group": "dev.edde746",
+    "module": "mpv-engine-core",
+    "version": "0.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core-jvm-0.1.2.jar",
+          "url": "mpv-engine-core-jvm-0.1.2.jar",
+          "size": 534574,
+          "sha512": "46f3cbeada9585860863fd44aab210c506a898a6230e713b9f3d7b69d7bdcae30450f04941ebc9621af9db4df1c5878a537c56acac9dd23d403d66d885e7ce09",
+          "sha256": "33f8a38d62b1804ddbcf1666d3a7ad0cb468593c25292af6348bfcb0cddb8312",
+          "sha1": "dd04df2da3e305e3a7cd8165f00779f13cd706a9",
+          "md5": "cafd3ceb06794f476c1f38f5ce79a5df"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core-jvm-0.1.2.jar",
+          "url": "mpv-engine-core-jvm-0.1.2.jar",
+          "size": 534574,
+          "sha512": "46f3cbeada9585860863fd44aab210c506a898a6230e713b9f3d7b69d7bdcae30450f04941ebc9621af9db4df1c5878a537c56acac9dd23d403d66d885e7ce09",
+          "sha256": "33f8a38d62b1804ddbcf1666d3a7ad0cb468593c25292af6348bfcb0cddb8312",
+          "sha1": "dd04df2da3e305e3a7cd8165f00779f13cd706a9",
+          "md5": "cafd3ceb06794f476c1f38f5ce79a5df"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "mpv-engine-core-jvm-0.1.2-sources.jar",
+          "url": "mpv-engine-core-jvm-0.1.2-sources.jar",
+          "size": 221643,
+          "sha512": "dab4f175098e49ae09ba98f9897251aaf744524aed9fb8c6a94eca6047f93dfd8b2c79209c668ebdbda29c53233ef4e4697e6b19ea9f7f7ce7dc456587cf9253",
+          "sha256": "97cdf46b0f2b4887ba7158094d4ec49fb6988e4c01398c509bf1f8cfa94cdcf6",
+          "sha1": "d2e29ee842e403665d000c2d0bb65f242b2dc2cc",
+          "md5": "0cf8c4d6cb1df11beeeae314c9d73b3f"
+        }
+      ]
+    }
+  ]
+}
