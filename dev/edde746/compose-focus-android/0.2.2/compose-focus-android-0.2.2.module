@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../compose-focus/0.2.2/compose-focus-0.2.2.module",
+    "group": "dev.edde746",
+    "module": "compose-focus",
+    "version": "0.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-focus.aar",
+          "url": "compose-focus-android-0.2.2.aar",
+          "size": 204216,
+          "sha512": "c5503b986ee28adbe4324b588982f79a432e14518b7c0fc48aa2f3ed1c737b41f55293c6c852bf86426dd060d748cf22f1b348e89342edcfe2a1f527b3236f45",
+          "sha256": "55781de45510cc03231a16e2b17deb3c15bff91304e876592a2a1673661818d2",
+          "sha1": "fcd38c1d9456658e394c77a8c8f0f7fcd0d3df1b",
+          "md5": "d95aa87fb96da6ea83a3ea6114c4da3e"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-focus.aar",
+          "url": "compose-focus-android-0.2.2.aar",
+          "size": 204216,
+          "sha512": "c5503b986ee28adbe4324b588982f79a432e14518b7c0fc48aa2f3ed1c737b41f55293c6c852bf86426dd060d748cf22f1b348e89342edcfe2a1f527b3236f45",
+          "sha256": "55781de45510cc03231a16e2b17deb3c15bff91304e876592a2a1673661818d2",
+          "sha1": "fcd38c1d9456658e394c77a8c8f0f7fcd0d3df1b",
+          "md5": "d95aa87fb96da6ea83a3ea6114c4da3e"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "compose-focus-android-0.2.2-sources.jar",
+          "url": "compose-focus-android-0.2.2-sources.jar",
+          "size": 48933,
+          "sha512": "461d070b25397b7992a3eb67b8d3c4162bec2dfec92665a7660f51600f1c17a2eaefba2072e4da1cd6f0f50aa0296b9eac3dbb2ca3f422ac779520bf283565cc",
+          "sha256": "c2a6d088d65440a5b75fd73c4946247817d02ccf8bec419a432ea725b1d2e402",
+          "sha1": "885bdfb11637b4435270b9cd2faedf4566f047bf",
+          "md5": "edea4ce4ef589f6b10801cdc66b06f47"
+        }
+      ]
+    }
+  ]
+}
