@@ -1,0 +1,490 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.edde746",
+    "module": "mpv-engine-core",
+    "version": "0.1.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mpv-engine-core-metadata-0.1.4.jar",
+          "url": "mpv-engine-core-0.1.4.jar",
+          "size": 52837,
+          "sha512": "6d3b41da4c839b6782f38d8b28d818fe768c2c182170ce88ec8bf45ad50d35663753df561e57eed2db438267eb081e495a1bc7aae9e9aacdd060270cbf22263b",
+          "sha256": "8bb83b7b4d4c02c25fa03a509588ab96af98a0d1e1760a9c9e7ace1b8f94e256",
+          "sha1": "181091ccd4ee3e883bbb4197828de8da2304c544",
+          "md5": "97a2c50b499e08a65b031e88f461daf9"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "mpv-engine-core-kotlin-0.1.4-sources.jar",
+          "url": "mpv-engine-core-0.1.4-sources.jar",
+          "size": 221786,
+          "sha512": "12853ae92d607170805eeae1e7d8c8ebcceb3a1dffdf83e72480d49bbfaa1beab648874ef79aab97274c92cea6845f8f27d4151ed71dcdde3ffea3b1dfa27d4f",
+          "sha256": "807db00006506aebc27e0fb07c3331bbd1ca2cd7874e1994d461569ff6ca1c3f",
+          "sha1": "66c9389697afb72211551ad4b01c2556d557044f",
+          "md5": "7f6c81486d9b5b18051ba7e091d6c6eb"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-android/0.1.4/mpv-engine-core-android-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-android",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-android/0.1.4/mpv-engine-core-android-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-android",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-android/0.1.4/mpv-engine-core-android-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-android",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-iosarm64/0.1.4/mpv-engine-core-iosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-iosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-iosarm64/0.1.4/mpv-engine-core-iosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-iosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-iosarm64/0.1.4/mpv-engine-core-iosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-iosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-iossimulatorarm64/0.1.4/mpv-engine-core-iossimulatorarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-iossimulatorarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-iossimulatorarm64/0.1.4/mpv-engine-core-iossimulatorarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-iossimulatorarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-iossimulatorarm64/0.1.4/mpv-engine-core-iossimulatorarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-iossimulatorarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-jvm/0.1.4/mpv-engine-core-jvm-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-jvm",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-jvm/0.1.4/mpv-engine-core-jvm-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-jvm",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-jvm/0.1.4/mpv-engine-core-jvm-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-jvm",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-macosarm64/0.1.4/mpv-engine-core-macosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-macosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-macosarm64/0.1.4/mpv-engine-core-macosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-macosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-macosarm64/0.1.4/mpv-engine-core-macosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-macosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-macosx64/0.1.4/mpv-engine-core-macosx64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-macosx64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "macosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-macosx64/0.1.4/mpv-engine-core-macosx64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-macosx64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-macosx64/0.1.4/mpv-engine-core-macosx64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-macosx64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-tvosarm64/0.1.4/mpv-engine-core-tvosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-tvosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-tvosarm64/0.1.4/mpv-engine-core-tvosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-tvosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-tvosarm64/0.1.4/mpv-engine-core-tvosarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-tvosarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-tvossimulatorarm64/0.1.4/mpv-engine-core-tvossimulatorarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-tvossimulatorarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-tvossimulatorarm64/0.1.4/mpv-engine-core-tvossimulatorarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-tvossimulatorarm64",
+        "version": "0.1.4"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mpv-engine-core-tvossimulatorarm64/0.1.4/mpv-engine-core-tvossimulatorarm64-0.1.4.module",
+        "group": "dev.edde746",
+        "module": "mpv-engine-core-tvossimulatorarm64",
+        "version": "0.1.4"
+      }
+    }
+  ]
+}
