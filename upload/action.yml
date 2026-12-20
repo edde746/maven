@@ -1,0 +1,46 @@
+name: Upload Maven release to R2
+description: Atomically uploads new versioned Maven files (never overwriting) and updated maven-metadata.xml files to Cloudflare R2.
+inputs:
+  dir:
+    description: Local Maven repository staging directory.
+    required: true
+  prefix:
+    description: Bucket key prefix to upload.
+    required: false
+    default: dev/
+  summary-title:
+    description: Optional heading written to GITHUB_STEP_SUMMARY.
+    required: false
+    default: ""
+  endpoint:
+    description: Cloudflare R2 S3 API endpoint URL.
+    required: true
+  bucket:
+    description: Cloudflare R2 bucket name.
+    required: false
+    default: maven
+  access-key-id:
+    description: Cloudflare R2 access key ID.
+    required: true
+  secret-access-key:
+    description: Cloudflare R2 secret access key.
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Upload staged Maven artifacts to R2
+      shell: bash
+      env:
+        R2_ENDPOINT: ${{ inputs.endpoint }}
+        R2_BUCKET: ${{ inputs.bucket }}
+        R2_ACCESS_KEY_ID: ${{ inputs.access-key-id }}
+        R2_SECRET_ACCESS_KEY: ${{ inputs.secret-access-key }}
+        STAGE_DIR: ${{ inputs.dir }}
+        KEY_PREFIX: ${{ inputs.prefix }}
+        SUMMARY_TITLE: ${{ inputs.summary-title }}
+      run: |
+        args=(upload --dir "$STAGE_DIR" --prefix "$KEY_PREFIX")
+        if [[ -n "$SUMMARY_TITLE" ]]; then
+          args+=(--summary-title "$SUMMARY_TITLE")
+        fi
+        python3 "${{ github.action_path }}/../scripts/r2_maven.py" "${args[@]}"

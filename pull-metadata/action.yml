@@ -1,0 +1,36 @@
+name: Pull Maven metadata from R2
+description: Downloads existing maven-metadata.xml files from Cloudflare R2 into a local staging directory.
+inputs:
+  dir:
+    description: Local Maven repository staging directory.
+    required: true
+  prefix:
+    description: Bucket key prefix to scan.
+    required: false
+    default: dev/
+  endpoint:
+    description: Cloudflare R2 S3 API endpoint URL.
+    required: true
+  bucket:
+    description: Cloudflare R2 bucket name.
+    required: false
+    default: maven
+  access-key-id:
+    description: Cloudflare R2 access key ID.
+    required: true
+  secret-access-key:
+    description: Cloudflare R2 secret access key.
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Pull maven-metadata.xml files from R2
+      shell: bash
+      env:
+        R2_ENDPOINT: ${{ inputs.endpoint }}
+        R2_BUCKET: ${{ inputs.bucket }}
+        R2_ACCESS_KEY_ID: ${{ inputs.access-key-id }}
+        R2_SECRET_ACCESS_KEY: ${{ inputs.secret-access-key }}
+        STAGE_DIR: ${{ inputs.dir }}
+        KEY_PREFIX: ${{ inputs.prefix }}
+      run: python3 "${{ github.action_path }}/../scripts/r2_maven.py" pull-metadata --dir "$STAGE_DIR" --prefix "$KEY_PREFIX"
