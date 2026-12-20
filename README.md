@@ -1,18 +1,18 @@
 # maven
 
-The Maven repository of edde746's Kotlin libraries (`dev.edde746:*` and their Gradle plugins), served by GitHub Pages
-at **https://edde746.github.io/maven/**.
+The Maven repository of edde746's Kotlin libraries (`dev.edde746:*` and their Gradle plugins), hosted on Cloudflare R2
+and served at **https://maven.edde746.dev/**.
 
-| Source | What it publishes here |
+| Source | What it publishes |
 |---|---|
-| [kmp-kit](https://github.com/edde746/kmp-kit) | `desktop-platform`, `trackers`, `compose-focus`, the `dev.edde746.strings` plugin |
+| [kmp-kit](https://github.com/edde746/kmp-kit) | `desktop-platform`, `wayland-touch`, `trackers`, `compose-focus`, the `dev.edde746.strings` plugin |
 | [mpv-build](https://github.com/edde746/mpv-build) | `mpv-engine-core`, `mpv-engine-desktop`, `mpv-engine-android`, `mpv-android`, the `dev.edde746.mpv-artifacts` plugin |
+| [compose-dcomp](https://github.com/edde746/compose-dcomp) | `compose-dcomp-*` native Compose Multiplatform window host libraries |
 
-Each source's release workflow publishes a tagged version here as one commit (`dev.edde746 kmp-kit <version>`,
-`dev.edde746 mpv-build kotlin <version>`, `dev.edde746 mpv-build gradle-plugin <version>`) and never replaces a
-published file; nothing is published by hand. Every file is signed (`.asc`) by the key `35D926AB946847B2`. Releases
-publish no javadoc jars (only Maven Central asks for them); the first versions here, copied from Maven Central, have
-them.
+Each source's release workflow publishes a tagged version directly to the `maven` R2 bucket using this repository's
+composite actions (`pull-metadata/` and `upload/`) and never replaces a published file; nothing is published by hand.
+Every file is signed (`.asc`) by the key `35D926AB946847B2`. Releases publish no javadoc jars (only Maven Central asks
+for them); the earliest versions copied from Maven Central still have them.
 
 ## Using it
 
@@ -22,7 +22,7 @@ In `settings.gradle.kts`, so `dev.edde746` artifacts come only from here:
 pluginManagement {
     repositories {
         exclusiveContent {
-            forRepository { maven("https://edde746.github.io/maven/") }
+            forRepository { maven("https://maven.edde746.dev/") }
             // The plugins' markers are in dev.edde746.<plugin>, their implementations in dev.edde746.
             filter { includeGroupByRegex("""dev\.edde746(\..+)?""") }
         }
@@ -33,7 +33,7 @@ pluginManagement {
 dependencyResolutionManagement {
     repositories {
         exclusiveContent {
-            forRepository { maven("https://edde746.github.io/maven/") }
+            forRepository { maven("https://maven.edde746.dev/") }
             filter { includeGroup("dev.edde746") }
         }
         mavenCentral()
@@ -41,11 +41,22 @@ dependencyResolutionManagement {
 }
 ```
 
-## Size
+## How publishing works
 
-GitHub Pages publishes at most 1 GB, and no file may be over 100 MB. An mpv-build release is about 70 MB (its
-`mpv-android` AAR, the Android natives, is 54 MB), a kmp-kit release a few MB. To make room, delete the versions no
-released app pins: the version's directory, and its `<version>` line in the artifact's `maven-metadata.xml` (then
-rewrite the `.md5`, `.sha1`, `.sha256` and `.sha512` beside it). Git keeps every file a commit ever held, so that frees
-Pages but not the repository: when the repository nears 1 GB, the owner replaces its history with one commit of the
-current tree.
+This repository holds the zero-dependency Python uploader ([`scripts/r2_maven.py`](scripts/r2_maven.py)) and two
+composite GitHub Actions used by the release workflows:
+
+1. **`edde746/maven/pull-metadata`** downloads only existing `*/maven-metadata.xml` files from R2 into a temporary
+   staging directory and records each file's ETag and SHA-256.
+2. Gradle runs `./gradlew publishAllPublicationsToMavenRepository -PmavenRepo=<stage>`, signing every file and merging
+   the new version into each module's `maven-metadata.xml` (and regenerating `.md5`, `.sha1`, `.sha256`, `.sha512`).
+3. **`edde746/maven/upload`** uploads all versioned artifact files **first** with `If-None-Match: *` and
+   `Cache-Control: public, max-age=31536000, immutable` (R2 rejects overwrites atomically with HTTP 412), and then
+   uploads only new or modified `maven-metadata.xml` files (guarded with `If-Match` / `If-None-Match`) and their
+   sibling checksums with `Cache-Control: no-cache`.
+
+Each publisher repository's `release` environment needs these secrets:
+
+- `R2_ENDPOINT`: Cloudflare R2 S3 API endpoint (`https://<account-id>.r2.cloudflarestorage.com`)
+- `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`: bucket-scoped (`maven`, Object Read & Write) R2 API token credentials
+- `SIGNING_KEY` and `SIGNING_KEY_PASSWORD`: ASCII-armoured GPG signing key
