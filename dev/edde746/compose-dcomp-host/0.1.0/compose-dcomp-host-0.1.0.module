@@ -1,0 +1,186 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.edde746",
+    "module": "compose-dcomp-host",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.edde746",
+          "module": "compose-dcomp-shims",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-desktop",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation-desktop",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.skiko",
+          "module": "skiko-awt",
+          "version": {
+            "requires": "0.156.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-dcomp-host-0.1.0.jar",
+          "url": "compose-dcomp-host-0.1.0.jar",
+          "size": 308848,
+          "sha512": "8affcd7bc1d62e1710633e36fcf1390f9e40d5c24d7bfa1bff85141ab5f019b08e5be3991f9365f0bd61998ad5e8708af54a78abdaed4fb29ae4f8eb987c2a42",
+          "sha256": "413b58b3cbbbbacd7a7a21a09284a5efb650ca7fab100b50497865bd976fa8b4",
+          "sha1": "fc0c9546eb6a91704fff2aa9fd7032c8381283e7",
+          "md5": "548e47969ebaf82e3f43ddb55ebee112"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.edde746",
+          "module": "compose-dcomp-shims",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-desktop",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation-desktop",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.skiko",
+          "module": "skiko-awt",
+          "version": {
+            "requires": "0.156.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-dcomp-host-0.1.0.jar",
+          "url": "compose-dcomp-host-0.1.0.jar",
+          "size": 308848,
+          "sha512": "8affcd7bc1d62e1710633e36fcf1390f9e40d5c24d7bfa1bff85141ab5f019b08e5be3991f9365f0bd61998ad5e8708af54a78abdaed4fb29ae4f8eb987c2a42",
+          "sha256": "413b58b3cbbbbacd7a7a21a09284a5efb650ca7fab100b50497865bd976fa8b4",
+          "sha1": "fc0c9546eb6a91704fff2aa9fd7032c8381283e7",
+          "md5": "548e47969ebaf82e3f43ddb55ebee112"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "compose-dcomp-host-0.1.0-sources.jar",
+          "url": "compose-dcomp-host-0.1.0-sources.jar",
+          "size": 56658,
+          "sha512": "69860119d6d15547f04acc1a93a236a01821bae29de75af39ca5f0555912630549bd01f40c809c53823be70280b5da12dfe9006a8ac7fe12f3966985b3c5c79e",
+          "sha256": "0348740a5326e5da844e44bda9ddecd7404f2b573abdfe1001530dcf812ffaf2",
+          "sha1": "169a588961e2ca7426841f7e37b2edfc59f3c993",
+          "md5": "4dbe4fc10568b84a78a091d7b4639182"
+        }
+      ]
+    }
+  ]
+}
